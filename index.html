@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Software Developer & ML Engineer</title>
+    <!-- Modern web typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Breaking Bad Style Overlay Easter Egg -->
+    <div id="bb-overlay" class="hidden"></div>
+
+    <nav class="navbar">
+        <div class="logo">Amey's Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#play">Play</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Interactive Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">Building Intelligent Systems<br>and Scalable Web Applications.</h1>
+            <p class="hero-subtitle">Full-Stack Developer & Machine Learning Practitioner</p>
+
+            <!-- Mascot Gimmick -->
+            <div class="mascot-container" id="mascot">
+                <svg id="cat-svg" viewBox="0 0 100 100" width="120" height="120" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Cat Body -->
+                    <path class="cat-body" d="M 20,80 C 20,40 80,40 80,80 Z" fill="#b533ff" />
+                    <!-- Cat Ears -->
+                    <polygon class="cat-ear" points="20,50 30,20 40,40" fill="#cc66ff" />
+                    <polygon class="cat-ear" points="80,50 70,20 60,40" fill="#cc66ff" />
+                    <!-- Eyes -->
+                    <circle cx="35" cy="55" r="8" fill="#fff" />
+                    <circle cx="65" cy="55" r="8" fill="#fff" />
+                    <!-- Pupils that will move -->
+                    <circle id="pupil-left" cx="35" cy="55" r="3" fill="#000" />
+                    <circle id="pupil-right" cx="65" cy="55" r="3" fill="#000" />
+                    <!-- Nose/Mouth -->
+                    <polygon points="48,65 52,65 50,68" fill="#000" />
+                    <path d="M 45,70 Q 50,75 55,70" fill="none" stroke="#000" stroke-width="2" />
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me / Background -->
+    <section id="about" class="about-section">
+        <div class="section-container">
+            <h2 class="section-title">About Me</h2>
+
+            <div class="about-grid">
+                <!-- Hologram Profile Photo -->
+                <div class="profile-hologram reveal">
+                    <div class="hologram-container">
+                        <img src="assets/user_profile.jpg" alt="Amey Sawant" class="profile-img">
+                        <div class="hologram-scanline"></div>
+                        <div class="hologram-glitch"></div>
+                    </div>
+                </div>
+
+                <div class="about-content reveal">
+                    <p class="about-text">
+                        With a strong academic foundation in software engineering and artificial intelligence, I am
+                        passionate about bridging the gap between complex machine learning models and functional,
+                        user-facing web applications.
+                    </p>
+                    <p class="about-text">
+                        My expertise lies in translating cutting-edge ML research into scalable, responsive systems that
+                        deliver intuitive user experiences. I believe that powerful AI is most impactful when wrapped in
+                        clean, accessible design.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Showcase (The 'Scanner' Interface) -->
+    <section id="projects" class="projects-section">
+        <div class="section-container">
+            <h2 class="section-title">Projects Console</h2>
+            <p class="section-desc">Select a module to initiate data scan.</p>
+
+            <div class="scanner-ui">
+                <div class="project-list">
+                    <button class="project-btn" data-project="agent">AI Debugging Agent</button>
+                    <button class="project-btn" data-project="share">ShareSphere</button>
+                    <button class="project-btn" data-project="realestate">Full-Stack Real Estate Platform</button>
+                    <button class="project-btn" data-project="kaggle">Predictive Modeling & Kaggle</button>
+                </div>
+
+                <div class="scanner-display" id="scanner-display">
+                    <div class="scanner-line"></div>
+                    <div id="project-details" class="project-details hidden">
+                        <!-- Content injected via JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Skills & Hidden Easter Eggs -->
+    <section id="skills" class="skills-section">
+        <div class="section-container">
+            <h2 class="section-title">Technical Arsenal</h2>
+
+            <div class="skills-cloud">
+                <div class="skill-category">
+                    <h3>Full-Stack Development</h3>
+                    <div class="tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Next.js</span>
+                        <span class="tag">TypeScript</span>
+                        <span class="tag">HTML/CSS</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Machine Learning</h3>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">TensorFlow</span>
+                        <span class="tag">PyTorch</span>
+                        <span class="tag">Scikit-Learn</span>
+                        <span class="tag">NLP</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Systems Architecture</h3>
+                    <div class="tags">
+                        <span class="tag">Docker</span>
+                        <span class="tag">AWS / Cloud</span>
+                        <span class="tag">CI/CD</span>
+                        <span class="tag">SQL / NoSQL</span>
+                        <span class="tag">Microservices</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Easter Egg -->
+            <div class="easter-egg-container">
+                <svg id="flask-icon" viewBox="0 0 24 24" width="24" height="24" xmlns="http://www.w3.org/2000/svg"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10 2v7.31"></path>
+                    <path d="M14 9.3V1.99"></path>
+                    <path d="M8.5 2h7"></path>
+                    <path d="M14 9.3a6.5 6.5 0 1 1-4 0"></path>
+                    <path d="M5.52 16h12.96"></path>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Play Section / Mini-game Gimmick -->
+    <section id="play" class="play-section">
+        <div class="section-container">
+            <h2 class="section-title">Code Runner Challenge</h2>
+            <p class="section-desc">Dodge the Bugs! Use Left / Right arrows to move.</p>
+            <div class="game-container reveal">
+                <canvas id="game-canvas" width="600" height="400"></canvas>
+                <div id="game-overlay" class="game-overlay">
+                    <h3 id="game-title">Press Space to Start</h3>
+                    <p id="game-score-display" class="hidden">Score: <span id="final-score">0</span></p>
+                </div>
+                <div class="score-board">Score: <span id="current-score">0</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-container">
+            <h2 class="section-title">Initiate Contact</h2>
+
+            <form id="contact-form" class="contact-form">
+                <div class="input-group">
+                    <input type="text" id="name" required placeholder="Name">
+                    <span class="input-highlight"></span>
+                </div>
+                <div class="input-group">
+                    <input type="email" id="email" required placeholder="Email">
+                    <span class="input-highlight"></span>
+                </div>
+                <div class="input-group">
+                    <textarea id="message" rows="4" required placeholder="Message"></textarea>
+                    <span class="input-highlight"></span>
+                </div>
+                <button type="submit" class="submit-btn" id="submit-btn" data-hover="Initialize Data Transmit...">
+                    <span class="btn-text">Send Message</span>
+
+                    <!-- Footer Mascot -->
+                    <div class="footer-mascot">
+                        <svg viewBox="0 0 100 50" width="60" height="30" class="sleeping-cat">
+                            <path class="cat-body-sleep" d="M 10,40 Q 50,0 90,40 Z" fill="#b533ff" />
+                            <!-- Zzz symbols added via CSS animations -->
+                            <text x="20" y="20" class="zzz z1">z</text>
+                            <text x="40" y="10" class="zzz z2">z</text>
+                        </svg>
+                    </div>
+                </button>
+            </form>
+
+            <div class="social-links">
+                <a href="https://github.com/Amey2506" target="_blank" class="social-icon">GitHub</a>
+                <a href="https://www.linkedin.com/in/amey-sawant-b98473248/" target="_blank"
+                    class="social-icon">LinkedIn</a>
+                <a href="https://www.kaggle.com/amey2506" target="_blank" class="social-icon">Kaggle</a>
+                <a href="mailto:ameysawant2506@gmail.com" class="social-icon">Email</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Amey. Built with raw HTML, CSS, and JS.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
